@@ -1,0 +1,38 @@
+[2026-12-02T05:06:11.992Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.8f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 42796 --ipc-path Unity-Upm-42796 -l 2 --log-file 'C:\\Users\\valer\\Proyectos de Unity\\Reto/Logs/upm.log'
+[2026-12-02T05:06:12.026Z][INFO] IPC server started (IPC path=Unity-Upm-42796).
+[2026-12-02T05:06:12.026Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-42796.
+[2026-12-02T05:06:14.805Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T05:06:15.021Z][INFO] project:list-packages --> 200 (216 ms)
+[2026-12-02T05:06:15.065Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T05:06:15.079Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-02T05:06:15.087Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-02T05:06:15.880Z][INFO] project:list-packages --> 200 (815 ms)
+[2026-12-02T05:06:20.200Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T05:06:20.229Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T05:06:20.314Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T05:06:20.509Z][INFO] project:list-packages --> 200 (308 ms)
+[2026-12-02T05:06:20.535Z][INFO] project:list-packages --> 200 (307 ms)
+[2026-12-02T05:06:20.593Z][INFO] project:list-packages --> 200 (279 ms)
+[2026-12-02T05:06:21.342Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-02T05:06:21.346Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-12-02T05:06:21.398Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T05:06:23.726Z][INFO] project:list-packages --> 200 (2328 ms)
+[2026-12-02T05:06:24.191Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T05:06:24.407Z][INFO] project:list-packages --> 200 (216 ms)
+[2026-12-02T05:06:25.886Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ai.assistant"
+}
+[2026-12-02T05:06:25.918Z][INFO] packages:get-packageinfo --> 200 (32 ms)
+[2026-12-02T05:06:27.074Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T05:06:27.198Z][INFO] project:list-packages --> 200 (124 ms)
